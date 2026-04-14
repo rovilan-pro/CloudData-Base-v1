@@ -1,0 +1,23 @@
+# Overview
+
+CloudData Base for user's personal storage use
+
+creating a database using SQL, and PostgreSQL as the main database, while using python as the backend of the program. 
+for the interface and UI we used HTML. and for future interface and beautification we will use CSS.
+
+
+# Development Environment
+
+SQL
+PostgreSQL
+Python
+Flask
+HTML
+psycopg2
+
+# Useful Websites
+
+* [cloud google](https://cloud.google.com/sql)
+* [riseuplabs](https://riseuplabs.com/how-to-build-a-cloud-software/)
+* [w3schools](https://www.w3schools.com/sql/)
+* [psotgresql](https://www.postgresql.org)

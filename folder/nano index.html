@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mini Drive</title>
+</head>
+<body>
+
+<h1>Mini Drive</h1>
+
+<form action="/upload" method="POST">
+    <input type="text" name="filename" placeholder="Enter file name">
+    <button type="submit">Upload</button>
+</form>
+
+<h2>Files</h2>
+
+<ul>
+    {% for file in files %}
+        <li>{{ file[1] }} - {{ file[2] }}</li>
+    {% endfor %}
+</ul>
+
+</body>
+</html>
